@@ -94,6 +94,59 @@
       color: var(--stone-light);
     }
 
+    .contact-bar {
+      margin-top: 1.25rem;
+      font-size: 0.85rem;
+      color: var(--stone-light);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem 1.5rem;
+    }
+
+    .contact-bar a {
+      color: var(--sage);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .contact-bar a:hover {
+      color: var(--moss);
+      border-bottom-color: var(--moss);
+    }
+
+    /* Accomplishments list */
+    .accomplishments ul {
+      list-style: none;
+    }
+
+    .accomplishments li {
+      position: relative;
+      padding-left: 1.25rem;
+      margin-bottom: 0.6rem;
+      color: var(--stone);
+      font-size: 0.95rem;
+    }
+
+    .accomplishments li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--sage);
+    }
+
+    /* Personal */
+    .personal p {
+      color: var(--stone);
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .personal p:last-child {
+      margin-bottom: 0;
+    }
+
     /* Sections */
     section {
       padding: 3.5rem 0;
@@ -158,6 +211,10 @@
       margin-top: 0.75rem;
       font-size: 0.9rem;
       color: var(--stone);
+    }
+
+    .exp-desc > p {
+      margin-bottom: 0.5rem;
     }
 
     .exp-desc ul {
@@ -338,6 +395,20 @@
       color: var(--paper);
     }
 
+    .cta-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    .exp-tech {
+      margin-top: 0.5rem;
+      font-size: 0.8rem;
+      color: var(--stone-light);
+      font-style: italic;
+    }
+
     @media (max-width: 640px) {
       .container {
         padding: 2rem 1rem 4rem;
@@ -359,81 +430,127 @@
       <p class="zen-label">静 · 和 · 簡</p>
       <h1>Vinil Bhandari</h1>
       <p class="tagline">Head of Cloud & Full Stack Engineering @ NYSE</p>
-      <p class="location">New York City Metropolitan Area</p>
+      <p class="location">New Jersey, USA</p>
+      <div class="contact-bar">
+        <a href="tel:+16787611708">📞 +1 678-761-1708</a>
+        <a href="mailto:vinil.bhandari@gmail.com">✉ vinil.bhandari@gmail.com</a>
+        <a href="https://github.com/karmakoder" target="_blank" rel="noopener">GitHub: @karmakoder</a>
+      </div>
     </header>
 
     <section class="about">
-      <h2>About</h2>
+      <h2>Professional Summary</h2>
       <p>
-        Vinil serves as the <span class="highlight">Head of Cloud & Full Stack Engineering</span> at the New York Stock Exchange—
-        building the next generation of web, APIs & infrastructure. With <span class="highlight">20+ years</span> of experience,
-        he leads teams that deliver real-time market data, surveillance platforms, and cloud-native systems at scale.
+        Calm headed Senior Engineering executive with <span class="highlight">20+ years</span> of hands-on full stack development and IT leadership experience. Proven track record of scaling engineering teams of up to 50 engineers across multiple locations, establishing multi-cloud practices from scratch, and building large-scale enterprise systems across financial services, banking, healthcare, e-commerce, and education technology.
       </p>
     </section>
 
+    <section class="accomplishments">
+      <h2>Key Accomplishments</h2>
+      <ul>
+        <li>Spearheaded the launch of the NYSE Cloud Streaming Platform (GitHub) — adopted broadly across the exchange.</li>
+        <li>Launched NYSE's first Data-as-a-Service product in the cloud, featured in an AWS industry case study.</li>
+        <li>Built Prism, an internal no/low-code full stack engineering platform used by thousands of NYSE users, hosting 40+ production applications handling up to 50,000 trades/second.</li>
+        <li>Led large-scale buildout and orchestration of NYSE's Surveillance Platform using cutting-edge cloud technologies to process 30+ PetaBytes of data.</li>
+        <li>Built an international checkout platform for 300+ Tier-1 retailers (Macy's, Harrods, Aeropostale) processing $800M+ in annual transactions.</li>
+        <li>Migrated an entire Kaplan business unit's infrastructure to AWS.</li>
+        <li>Founded and grew the open-source CoronaSafe platform, raising funds and scaling a volunteer engineering community from a handful to 500+ global contributors.</li>
+        <li>Inducted into Executive Leadership Program @ NYSE & Accelerated Leadership Program @ Kaplan Test Prep.</li>
+      </ul>
+    </section>
+
     <section class="experience">
-      <h2>Experience</h2>
+      <h2>Professional Experience</h2>
 
       <div class="exp-item">
-        <div class="exp-role">Head of Cloud & Full Stack Engineering</div>
-        <div class="exp-company">NYSE</div>
-        <div class="exp-meta">Apr 2024 – Present</div>
-        <div class="exp-desc">
-          Building next-generation web, APIs & infrastructure stacks. We are hiring!!!
-        </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-role">Director of Engineering</div>
-        <div class="exp-company">NYSE</div>
-        <div class="exp-meta">Jan 2019 – Feb 2024 · New York</div>
+        <div class="exp-role">Head of Cloud & Full-Stack Engineering</div>
+        <div class="exp-company">New York Stock Exchange (NYSE / ICE) · New York, NY</div>
+        <div class="exp-meta">Feb 2019 – Present</div>
         <div class="exp-desc">
           <ul>
-            <li>Led delivery of NYSE daily TAQ data on cloud; ultra-low latency for investors.</li>
-            <li>Launched full Surveillance platform on AWS — ~10TB/day, cutting-edge orchestration & monitoring.</li>
-            <li>Modernized regulatory-apps; led user-facing interfaces for NYSE Pillar SIP migration.</li>
-            <li>AWS re:Invent 2022 speaker.</li>
+            <li>Spearheaded the NYSE Cloud Streaming Platform (GitHub), enabling real-time financial data at scale. Building a massive real-time streaming platform across the org that will handle 10 Million msgs/sec.</li>
+            <li>Launched NYSE's first cloud-native Data-as-a-Service product, cutting historical data download times significantly — recognized in an AWS industry case study.</li>
+            <li>Delivered the Trade Reporting Facility (TRF) portal, streamlining regulatory reporting workflows.</li>
+            <li>Built Prism, an internal no/low-code platform now hosting 40+ production applications used by thousands of internal users, with some apps sustaining 50,000 trades/second.</li>
+            <li>Led the cloud-based NYSE Surveillance Platform, processing 30+ PetaBytes of market data using cutting-edge cloud technologies.</li>
+            <li>Directed user-facing interfaces for NYSE's Pillar SIP migration, delivering ultra-low latency improvements for investors.</li>
+            <li>Founded NYSE's first ML/AI team and prototyped multiple AI-driven initiatives. Upskilling teams on latest AI toolsets and techniques.</li>
+            <li>Building NYSE Vault — A mobile application for Priority Pass–like experience for C-level execs coming to NYSE.</li>
           </ul>
         </div>
       </div>
 
       <div class="exp-item">
         <div class="exp-role">Director of Engineering</div>
-        <div class="exp-company">BigCommerce</div>
-        <div class="exp-meta">Mar 2018 – Nov 2018 · San Francisco Bay Area</div>
+        <div class="exp-company">BigCommerce Inc. · San Francisco, CA</div>
+        <div class="exp-meta">Mar 2018 – Oct 2018</div>
         <div class="exp-desc">
-          Led CI migration (SolanoLabs → CircleCI), org-wide Quality Engineering transformation, managed 3 Engineering Managers.
+          <p>SaaS eCommerce platform serving 60,000+ B2B and B2C merchants.</p>
+          <ul>
+            <li>Led multi-lingual support engineering for the admin portal, emails, and WYSIWYG merchandising editor.</li>
+            <li>Revamped recruiting processes, yielding immediate improvements in Diversity & Inclusion outcomes.</li>
+            <li>Elevated the Quality Engineering function across the entire organization.</li>
+          </ul>
         </div>
+        <div class="exp-tech">Technologies: GCP, React, CI/CD, gRPC, New Relic, Splunk</div>
       </div>
 
       <div class="exp-item">
         <div class="exp-role">Director of Engineering</div>
-        <div class="exp-company">Borderfree</div>
-        <div class="exp-meta">Apr 2014 – Feb 2018 · Greater NYC</div>
+        <div class="exp-company">Borderfree Inc. · New York, NY</div>
+        <div class="exp-meta">Apr 2014 – Feb 2018</div>
         <div class="exp-desc">
+          <p>Technology platform enabling 300+ global retailers to manage international e-commerce sales, localized payments, and cross-border shipments across 220 countries.</p>
           <ul>
-            <li>MEAN stack checkout platform for 300+ tier-1 retailers (Macy's, Bloomingdale's); ~$400MM transactions.</li>
-            <li>Scalable Node.js app for Alibaba; Tmall/Myntra integrations; A/B testing (Optimizely) — conversion 12% → 19%.</li>
-            <li>2 CEO Excellence Awards; 2 company Hackathons.</li>
+            <li>Scaled team and platform to support 30× YoY order volume growth; established a new engineering office of 17 engineers in Ireland, managing a global team across 4 locations and 3 time zones.</li>
+            <li>Built marketplace connectors integrating Borderfree merchants with Tmall (China), Myntra (India), and Rakuten (Japan).</li>
+            <li>Led Conversion Optimization initiative — raised checkout conversion rate from 12% to 19% through A/B testing, generating a $15M revenue uplift.</li>
+            <li>Architected a high-throughput Node.js application (30 orders/sec) for the Alibaba partnership with 95%+ code coverage.</li>
+            <li>Established AWS infrastructure standards and CI/CD best practices across the organization, ensuring high availability via AppDynamics and JMeter.</li>
+            <li>Launched Refer-A-Friend, PayPal Payments, and self-service features — growing user acquisition 15× and revenue 5×.</li>
           </ul>
         </div>
+        <div class="exp-tech">Technologies: Node.js, AngularJS, MongoDB, MySQL, Play Framework, Scala, AWS, Salesforce, Zuora, Optimizely, Mulesoft</div>
       </div>
 
       <div class="exp-item">
-        <div class="exp-role">Technical Architect / Tech Lead</div>
-        <div class="exp-company">Kaplan Test Prep</div>
-        <div class="exp-meta">Dec 2009 – Jan 2014</div>
+        <div class="exp-role">Technical Architect</div>
+        <div class="exp-company">Kaplan Test Prep · New York, NY</div>
+        <div class="exp-meta">Dec 2009 – Feb 2014</div>
         <div class="exp-desc">
-          Cloud migration to AWS, Common Core test prep platform, MongoDB, RESTful services. Agile transition; 3rd prize first company Hackathon; Accelerated Leadership Program.
+          <ul>
+            <li>Led full AWS cloud migration of an entire business unit — provisioning AQ, Staging, and Production environments using EC2, RDS, and CloudWatch.</li>
+            <li>Delivered a web platform for common-core-aligned test preparation, successfully migrating existing products to Amazon EC2.</li>
+            <li>Built the Kaplan Institutional Admin Portal (IAP), including data modeling and a Quartz-based user provisioning pipeline processing 250+ user creations/minute.</li>
+            <li>Engineered a 66× concurrency improvement on the Smarttrack system — from 300 to 20,000+ concurrent users — by resolving performance bottlenecks in load balancers, app servers, and code.</li>
+            <li>Built cross-platform mobile apps (iOS, Android, BlackBerry) using Appcelerator, integrated with Kaplan's RESTful web services.</li>
+            <li>Promoted from Tech Lead to Technical Architect within 8 months.</li>
+          </ul>
         </div>
+        <div class="exp-tech">Technologies: Java, Spring, Hibernate, MySQL, Oracle, MongoDB, EC2, Maven, Selenium, Quartz, REST, JMS</div>
       </div>
 
       <div class="exp-item">
-        <div class="exp-role">Associate</div>
-        <div class="exp-company">Cognizant Technology Solutions</div>
-        <div class="exp-meta">Jun 2004 – Dec 2009</div>
+        <div class="exp-role">Team Lead</div>
+        <div class="exp-company">Express Script & Total Systems Prepaid · United States</div>
+        <div class="exp-meta">Mar 2007 – Dec 2009</div>
         <div class="exp-desc">
-          Mobile (Blackberry UI API), Hibernate, webservices, exception handling & auditing frameworks.
+          <ul>
+            <li>Led and mentored a team of 5 offshore developers — conducting code reviews, enforcing coding standards (Javadoc, PMD, Checkstyle), and delivering Java training.</li>
+            <li>Designed and built BlackBerry mobile application components using the BlackBerry UI API, integrated with Java/Hibernate/SOAP backend systems.</li>
+            <li>Developed SOAP/WSDL web services and exposed ESB services for account balance retrieval and fraud monitoring integration.</li>
+            <li>Improved CI pipelines using AnthillPro, enhanced UI performance with jQuery, and delivered JasperReports dashboards and SLA monitoring automation.</li>
+          </ul>
+        </div>
+        <div class="exp-tech">Technologies: Java, Hibernate, SOAP, Spring, EJB 3, Oracle, DB2, WebSphere, JMS, JasperReports, SVN, JIRA</div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-role">Senior Developer</div>
+        <div class="exp-company">Canadian Imperial Bank of Commerce (CIBC) · Canada & India</div>
+        <div class="exp-meta">Oct 2004 – Mar 2007</div>
+        <div class="exp-desc">
+          <p>Technologies: Java, J2EE, Struts, EJB 2.0, Spring Webflow, JSP, Oracle 8i/9i, WebSphere, JDBC, JMS</p>
         </div>
       </div>
     </section>
@@ -441,118 +558,120 @@
     <section class="education">
       <h2>Education</h2>
       <div class="edu-item">
-        <div class="edu-degree">B.Tech, Mechanical Engineering</div>
-        <div class="edu-school">National Institute of Technology Durgapur</div>
-        <div class="edu-meta">2000 – 2004 · Durgapur, West Bengal</div>
-      </div>
-    </section>
-
-    <section class="certifications">
-      <h2>Certifications</h2>
-      <div class="cert-item">
-        <div class="cert-name">AWS Solutions Architect Associate</div>
-        <div class="cert-issuer">Amazon Web Services</div>
-        <div class="cert-meta">Dec 2020</div>
-      </div>
-      <div class="cert-item">
-        <div class="cert-name">SCJP</div>
-        <div class="cert-issuer">Sun Microsystems</div>
-        <div class="cert-meta">Jun 2008</div>
+        <div class="edu-degree">Bachelor of Science in Engineering</div>
+        <div class="edu-school">National Institute of Technology, Durgapur · West Bengal, India</div>
+        <div class="edu-meta">2000 – 2004</div>
       </div>
     </section>
 
     <section class="skills">
-      <h2>Skills</h2>
+      <h2>Core Skills & Certifications</h2>
       <div class="skills-wrap">
-        <span class="skill-tag">Cloud & AWS</span>
-        <span class="skill-tag">Full Stack</span>
-        <span class="skill-tag">APIs & Infrastructure</span>
-        <span class="skill-tag">Low Latency Systems</span>
-        <span class="skill-tag">Node.js</span>
-        <span class="skill-tag">Java</span>
-        <span class="skill-tag">MEAN Stack</span>
-        <span class="skill-tag">MongoDB</span>
-        <span class="skill-tag">Agile & Leadership</span>
+        <span class="skill-tag">AWS Certified Solutions Architect</span>
+        <span class="skill-tag">Full Stack Engineering</span>
+        <span class="skill-tag">Cloud Architecture</span>
+        <span class="skill-tag">Kubernetes</span>
         <span class="skill-tag">CI/CD</span>
-      </div>
-    </section>
-
-    <section class="publications">
-      <h2>Publications</h2>
-      <div class="pub-item">
-        <div class="pub-title">How The New York Stock Exchange built its real-time market data platform on AWS</div>
-        <div class="pub-meta">July 2024 · AWS Industries Blog</div>
-        <a href="https://aws.amazon.com/blogs/industries/how-the-new-york-stock-exchange-built-its-real-time-market-data-platform-on-aws/" class="pub-link" target="_blank" rel="noopener">Read</a>
-      </div>
-      <div class="pub-item">
-        <div class="pub-title">How the NYSE cut download times and built a cloud-native platform for historical data</div>
-        <div class="pub-meta">October 2022 · AWS Industries Blog</div>
-        <a href="https://aws.amazon.com/blogs/industries/how-the-nyse-cut-download-times-and-built-a-cloud-native-platform-for-our-historical-data-products/" class="pub-link" target="_blank" rel="noopener">Read</a>
+        <span class="skill-tag">Scrum & Kanban</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">React</span>
+        <span class="skill-tag">Angular</span>
+        <span class="skill-tag">MongoDB</span>
+        <span class="skill-tag">MySQL</span>
+        <span class="skill-tag">PostgreSQL</span>
+        <span class="skill-tag">Scala</span>
+        <span class="skill-tag">AWS · GCP · Azure</span>
+        <span class="skill-tag">Microservices</span>
+        <span class="skill-tag">REST APIs · gRPC</span>
+        <span class="skill-tag">DevOps</span>
+        <span class="skill-tag">Engineering Leadership</span>
+        <span class="skill-tag">Agile · AI Transformation</span>
       </div>
     </section>
 
     <section class="honors">
-      <h2>Honors & Awards</h2>
-      <div class="honor-item">
-        <div class="honor-title">AWS re:Invent 2022 Speaker</div>
-        <div class="honor-issuer">AWS</div>
-        <div class="honor-meta">Represented NYSE at re:Invent Las Vegas</div>
-      </div>
+      <h2>Awards & Activities</h2>
       <div class="honor-item">
         <div class="honor-title">Best Alexa Hack</div>
-        <div class="honor-issuer">AngelHack Manhattan Hackathon 2016 · Amazon</div>
-        <div class="honor-meta">Restaurant reservations skill — github.com/karmakoder/alexa-opentable</div>
+        <div class="honor-issuer">AngelHack Manhattan Hackathon 2016</div>
+        <div class="honor-meta"><a href="https://github.com/karmakoder/alexa-opentable" class="pub-link" target="_blank" rel="noopener">GitHub</a></div>
       </div>
       <div class="honor-item">
-        <div class="honor-title">2 CEO Excellence Awards</div>
-        <div class="honor-issuer">Borderfree Inc.</div>
+        <div class="honor-title">1st Prize — AT&T Aspire Mobile App Hackathon (Project GuruCool)</div>
+        <div class="honor-issuer">AT&T</div>
       </div>
       <div class="honor-item">
-        <div class="honor-title">1st Prize — Most Sustainable Code (CAST Highlight)</div>
-        <div class="honor-issuer">National Level Hackathon · CAST Software</div>
+        <div class="honor-title">Best Coding Practices Award</div>
+        <div class="honor-issuer">Senator John Kerry Global Coding Competition (Team Femo)</div>
       </div>
       <div class="honor-item">
-        <div class="honor-title">1st Prize, Project GuruCool</div>
-        <div class="honor-issuer">AT&T Aspire Mobile App Hackathon NYC</div>
+        <div class="honor-title">2× CEO Excellence Award</div>
+        <div class="honor-issuer">BorderFree</div>
       </div>
       <div class="honor-item">
-        <div class="honor-title">Best Use of API</div>
-        <div class="honor-issuer">OpenTok · API Hack Day, AlleyNYC</div>
+        <div class="honor-title">3rd Prize — Kaplan's inaugural internal Hackathon competition</div>
+        <div class="honor-issuer">Kaplan Test Prep</div>
       </div>
       <div class="honor-item">
-        <div class="honor-title">Elected — Accelerated Leadership Program</div>
-        <div class="honor-issuer">Kaplan Test Prep · Only technologist in first batch</div>
+        <div class="honor-title">Won several Hackathon competitions in the NYC area</div>
+      </div>
+      <div class="honor-item">
+        <div class="honor-title">Development Champion</div>
+        <div class="honor-issuer">Organized and conducted Hackathons at NYSE, Kaplan & BorderFree</div>
       </div>
     </section>
 
-    <section class="recommendations">
-      <h2>Recommendations</h2>
-      <div class="rec-item">
-        <p class="rec-quote">"Vinil has been a pleasure to work with. His combination of creative problem solving and diligence has helped us efficiently collaborate and complete major projects on or ahead of schedule. I'm looking forward to achieving many more milestones together as we work together to redefine the way the NYSE provides data to the world."</p>
-        <p class="rec-author">— Anthony Zawadzki</p>
+    <section class="publications">
+      <h2>Publications & Media</h2>
+      <div class="pub-item">
+        <div class="pub-title">"Streaming Wall Street"</div>
+        <div class="pub-meta">YouTube</div>
+        <a href="https://www.youtube.com/results?search_query=NYSE+streaming+wall+street" class="pub-link" target="_blank" rel="noopener">Watch</a>
       </div>
-      <div class="rec-item">
-        <p class="rec-quote">"Vinil has been a ray of hope in our volunteer team. He has an enigmatic personality that is heartwarming—one of the best lead-by-example leaders I have worked with. Thoughtful; he intuitively understands what a team needs and works behind the scenes to solve. Despite being a leader in the biggest corporations, his humility is incomparable."</p>
-        <p class="rec-author">— Simran Soni</p>
+      <div class="pub-item">
+        <div class="pub-title">"NYSE Sped Up Its Real-Time Streaming Data 5× with Redpanda"</div>
+        <div class="pub-meta">VentureBeat</div>
+        <a href="https://venturebeat.com" class="pub-link" target="_blank" rel="noopener">Read</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-title">How The New York Stock Exchange built its real-time market data platform on AWS</div>
+        <div class="pub-meta">AWS Industries Blog · July 2024</div>
+        <a href="https://aws.amazon.com/blogs/industries/how-the-new-york-stock-exchange-built-its-real-time-market-data-platform-on-aws/" class="pub-link" target="_blank" rel="noopener">Read</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-title">How the NYSE cut download times and built a cloud-native platform for historical data</div>
+        <div class="pub-meta">AWS Industries Blog · October 2022</div>
+        <a href="https://aws.amazon.com/blogs/industries/how-the-nyse-cut-download-times-and-built-a-cloud-native-platform-for-our-historical-data-products/" class="pub-link" target="_blank" rel="noopener">Read</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-title">Caching in Amazon Web Services</div>
+        <div class="pub-meta">IJCTT</div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-title">Amazon Web Services Security Best Practices</div>
+        <div class="pub-meta">IJCTT</div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-title">Ultra-Low Latency Video Streaming using Verizon 5G and AWS Wavelength</div>
+        <div class="pub-meta">IJMRA</div>
       </div>
     </section>
 
-    <section class="orgs">
-      <h2>Beyond Work</h2>
-      <div class="exp-item">
-        <div class="exp-role">Professional Mentor</div>
-        <div class="exp-company">TechWomen (Dept. of State)</div>
-        <div class="exp-desc">Mentoring emerging leaders—Leadership, API development, scaling business.</div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-role">Advisor</div>
-        <div class="exp-company">PupilFirst — Modern classrooms reimagined</div>
-      </div>
+    <section class="personal">
+      <h2>Personal</h2>
+      <p>I write poetry and play music for 2 bands.</p>
+      <p>Awe struck with eastern mystic and Japanese philosophies like Atarimae, Ikigai & Ichigo Ichie.</p>
+      <p>Avid hiker and camper. Played basketball @ College Level in India.</p>
     </section>
 
     <section class="cta">
-      <a href="https://www.linkedin.com/in/vinilbhandari/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/vinilbhandari" target="_blank" rel="noopener">GitHub</a>
+      <div class="cta-links">
+        <a href="https://www.linkedin.com/in/vinilbhandari/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/karmakoder" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:vinil.bhandari@gmail.com">Email</a>
+        <a href="tel:+16787611708">Phone</a>
+      </div>
     </section>
   </div>
 </body>
